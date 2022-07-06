@@ -17,3 +17,4 @@ Basándome en los resultados obtenidos, concluyo que la mejor forma de obtener r
 
 # Gráfico final de instancias
 ![image](https://user-images.githubusercontent.com/57112653/177474638-26cbc7db-fe0e-467e-9e83-4ace0d462d2c.png)
+Este gráfico fue construido redondeando los números de las instancias y a su vez manteniendo un equilibrio entre tiempo de ejecución y calidad de la solución. 
