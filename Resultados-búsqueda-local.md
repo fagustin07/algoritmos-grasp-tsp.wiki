@@ -17,4 +17,4 @@ Basándome en los resultados obtenidos, concluyo que la mejor forma de obtener r
 
 # Gráfico final de instancias
 ![image](https://user-images.githubusercontent.com/57112653/177475675-25c35a17-4077-4726-ab2b-b17fb3de1f4f.png)  
-Este gráfico fue construido redondeando los números obtenidos en la fase de experimentación y a su vez manteniendo un equilibrio entre tiempo de ejecución y calidad de la solución.
+Este gráfico fue construido redondeando los resultados obtenidos en la fase de experimentación a criterio propio y a su vez manteniendo un equilibrio entre tiempo de ejecución y calidad de la solución.
