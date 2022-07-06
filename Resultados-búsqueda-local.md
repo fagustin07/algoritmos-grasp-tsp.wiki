@@ -16,3 +16,5 @@ Para esta prueba se realizaron 100 iteraciones de GRASP para cada instancia, con
 Basándome en los resultados obtenidos, concluyo que la mejor forma de obtener resultados cercanos al óptimo sin desperdiciar tiempo de cómputo en cuanto a iteraciones de búsqueda local es de N/2 veces, siendo N la cantidad de ciudades.
 
 # Gráfico final de instancias
+![image](https://user-images.githubusercontent.com/57112653/177475675-25c35a17-4077-4726-ab2b-b17fb3de1f4f.png)  
+Este gráfico fue construido redondeando los números obtenidos en la fase de experimentación y a su vez manteniendo un equilibrio entre tiempo de ejecución y calidad de la solución.
