@@ -13,7 +13,7 @@ A continuación se listan las iteraciones de GRASP con un máximo de 1000 iterac
 # ![image](https://user-images.githubusercontent.com/57112653/177462651-4327ae9a-3fde-45e5-bc7e-de89f013369c.png)
 
 # Gráfico final de instancias
-![image](https://user-images.githubusercontent.com/57112653/177476300-12d2e62b-702e-4134-9fe0-05218079e696.png)  
+![image](https://user-images.githubusercontent.com/57112653/177488039-0e60ac5c-946e-45da-a520-deb0efb83a00.png)  
 Este gráfico fue construido redondeando los resultados obtenidos en la fase de experimentación a criterio propio y a su vez manteniendo un equilibrio entre tiempo de ejecución y calidad de la solución. 
 
 # Conclusión
