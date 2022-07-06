@@ -14,7 +14,7 @@ Esta prueba la ejecuté varias veces y me dió siempre resultados similares. Asu
 # ![image](https://user-images.githubusercontent.com/57112653/177462651-4327ae9a-3fde-45e5-bc7e-de89f013369c.png)
 
 # Conclusión
-Basándome en los resultados obtenidos, concluyo que la mejor forma de obtener resultados cercanos al óptimo sin desperdiciar tiempo de cómputo en cuanto a iteraciones de GRASP es de N veces, siendo N la cantidad de ciudades.
+Basándome en los resultados obtenidos, concluyo que la mejor forma de obtener resultados cercanos al óptimo sin desperdiciar tiempo de cómputo en cuanto a iteraciones de GRASP es de N veces, siendo N la cantidad de ciudades. Esta decisión la tomé basándome en que las instancias son relativamente pequeñas y a su vez son sólo un ejemplo para cada cantidad de cdades. Si quisiera ser más estricto, o bien manejara instancias más grandes seguramente este número lo limitaría a algo similar a N/2 o incluso N/4 basándome en los resultados de las instancias más grandes.
 
 # Gráfico final de instancias
 ![image](https://user-images.githubusercontent.com/57112653/177476300-12d2e62b-702e-4134-9fe0-05218079e696.png)  
