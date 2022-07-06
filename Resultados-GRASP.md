@@ -1,5 +1,5 @@
 # Experimentación
-A continuación se listan las iteraciones de GRASP con un máximo de 1000 iteraciones. Donde para la búsqueda local las condiciones de corte son, que encuentre el mejor del vecindario, o bien que haya mejorado casi nada (1%) cada 5 iteraciones en N/2 veces. Para instancias donde no se vean las 400 iteraciones es debido a que fueron recortadas ya que los picos se aplanan y para tener mejor visualización de los resultados.
+A continuación se listan las iteraciones de GRASP con un máximo de 1000 iteraciones. Donde para la búsqueda local las condiciones de corte son, que encuentre el mejor del vecindario, o bien que haya mejorado casi nada (1%) cada 5 iteraciones en N/2 veces. Para instancias donde no se vean las 1000 iteraciones es debido a que fueron recortadas ya que, como los picos se aplanan, quería tener mejor visualización de los resultados.
 
 ![image](https://user-images.githubusercontent.com/57112653/177588659-fd510e7d-e6be-46a1-9d63-cf7475d70278.png)  
 1 iteración sin desperdiciar tiempo de cómputo   
@@ -85,3 +85,5 @@ Este gráfico fue construido redondeando los resultados obtenidos en la fase de 
 
 # Conclusión
 Basándome en los resultados obtenidos, concluyo que la mejor forma de obtener resultados cercanos al óptimo sin desperdiciar tiempo de cómputo en cuanto a iteraciones de GRASP es de el 60% de N, siendo N la cantidad de ciudades.
+
+Estas pruebas fueron hechas dos veces, en la primera la condición de corte de búsqueda local era que encuentre el mejor del vecindario, o bien que haya mejorado casi nada (10%) en N/2 veces, que como resultado me dió de hacer N iteraciones de GRASP. Pero en clase con los profesores entendí que estaba siendo demasiado exigente con la búsqueda local, por lo que refactoricé la condición de corte por la mencionada al incio y obtuve estos resultados que poseen mejor calidad de soluciones en cada iteración de GRASP.
