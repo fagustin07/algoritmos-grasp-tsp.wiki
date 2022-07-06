@@ -1,4 +1,4 @@
-# Metaheurística GRASP para TSP.
+# Metaheurística GRASP para TSP
 
 ## Qué se intenta resolver
 El problema del viajante de comercio (TSP – travelling salesman problem) trata de determinar el camino que debe seguir un comerciante que, con origen y destino en la misma ciudad, tiene que visitar n ciudades intermedias de modo que la distancia recorrida sea mínima.
