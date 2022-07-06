@@ -7,8 +7,7 @@ A continuación se listan las iteraciones de GRASP con un máximo de 1000 iterac
 # ![image](https://user-images.githubusercontent.com/57112653/177456844-42a56aa5-883d-4745-a6bc-0f94cc244d19.png)
 # ![image](https://user-images.githubusercontent.com/57112653/177457960-48c4df38-0e39-45bb-9004-09124cf4404a.png)
 # ![image](https://user-images.githubusercontent.com/57112653/177459536-4dd4372f-667c-4281-8f5a-3b231857dbfd.png)
-![image](https://user-images.githubusercontent.com/57112653/177464460-1606ab62-ee49-4efc-b1da-2cee1794fb17.png)  
-Esta prueba la ejecuté varias veces y me dió siempre resultados similares. Asumo que es por algo específico de esta instancia y que, en el general de las instancias de 130 ciudades, necesitarán 130 ejecuciones de GRASP.
+# ![image](https://user-images.githubusercontent.com/57112653/177464460-1606ab62-ee49-4efc-b1da-2cee1794fb17.png)  
 # ![image](https://user-images.githubusercontent.com/57112653/177462682-3d74ae9a-7c02-4cb3-81ba-96b6c8d72483.png)
 # ![image](https://user-images.githubusercontent.com/57112653/177467103-bf3ca0cc-2ab7-438b-87d7-2f73c74aba35.png)
 # ![image](https://user-images.githubusercontent.com/57112653/177462651-4327ae9a-3fde-45e5-bc7e-de89f013369c.png)
