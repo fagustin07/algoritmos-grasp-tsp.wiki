@@ -26,8 +26,6 @@ Ejemplo:
 > [#197] iteraciones en búsqueda local: 125  
 > ...  
 
+Gráficos generados:  
 ![image](https://user-images.githubusercontent.com/57112653/177480794-b1108128-43ef-454a-a2d2-1b641309587d.png)  
 ![image](https://user-images.githubusercontent.com/57112653/177480953-1f26b350-d20e-4bf0-9afd-c95337fe0012.png)
-
-
-Gráficos generados:
