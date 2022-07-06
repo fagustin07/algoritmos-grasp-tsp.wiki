@@ -16,3 +16,4 @@ A continuación se listan las iteraciones de GRASP con un máximo de 1000 iterac
 Basándome en los resultados obtenidos, concluyo que la mejor forma de obtener resultados cercanos al óptimo sin desperdiciar tiempo de cómputo en cuanto a iteraciones de GRASP es de N veces, siendo N la cantidad de ciudades.
 
 # Gráfico final de instancias
+![image](https://user-images.githubusercontent.com/57112653/177474638-26cbc7db-fe0e-467e-9e83-4ace0d462d2c.png)
