@@ -18,4 +18,4 @@ Esta prueba la ejecuté varias veces y me dió siempre resultados similares. Asu
 Este gráfico fue construido redondeando los resultados obtenidos en la fase de experimentación a criterio propio y a su vez manteniendo un equilibrio entre tiempo de ejecución y calidad de la solución.
 
 # Conclusión
-Basándome en los resultados obtenidos, concluyo que la mejor forma de obtener resultados cercanos al óptimo sin desperdiciar tiempo de cómputo en cuanto a iteraciones de búsqueda local es de N/2 veces, siendo N la cantidad de ciudades.
+Basándome en los resultados obtenidos, concluyo que la mejor forma de obtener resultados cercanos al óptimo sin desperdiciar tiempo de cómputo en cuanto a iteraciones de búsqueda local es de N/2 veces, siendo N la cantidad de ciudades, independientemente del tamaño de la entrada, en casi todos los casos alrededor del 50% de N las lineas se aplanan.
