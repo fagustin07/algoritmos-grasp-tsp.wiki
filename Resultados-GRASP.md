@@ -84,6 +84,6 @@ Este gráfico fue construido redondeando los resultados obtenidos en la fase de 
 ![image](https://user-images.githubusercontent.com/57112653/177610207-6d66394b-7859-4d8e-bccf-9a1ccbe9c723.png)
 
 # Conclusión
-Basándome en los resultados obtenidos, concluyo que la mejor forma de obtener resultados cercanos al óptimo sin desperdiciar tiempo de cómputo en cuanto a iteraciones de GRASP es de el 60% de N, siendo N la cantidad de ciudades.
+Basándome en los resultados obtenidos, concluyo que la mejor forma de obtener resultados cercanos al óptimo sin desperdiciar tiempo de cómputo en cuanto a iteraciones de GRASP es de el 60% de N, siendo N la cantidad de ciudades. Basándome en el general de los resultados concluyo que este porcentaje es el que mejor equilibra las iteraciones de GRASP entre las instancias chicas y las grandes.
 
 Estas pruebas fueron hechas dos veces, en la primera la condición de corte de búsqueda local era que encuentre el mejor del vecindario, o bien que haya mejorado casi nada (10%) en N/2 veces, que como resultado me dió de hacer N iteraciones de GRASP. Pero en clase con los profesores entendí que estaba siendo demasiado exigente con la búsqueda local, por lo que refactoricé la condición de corte por la mencionada al incio y obtuve estos resultados que poseen mejor calidad de soluciones en cada iteración de GRASP.
